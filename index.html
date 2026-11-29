@@ -244,4 +244,55 @@
             <div class="stat"><strong>11</strong><span>Different task types</span></div>
             <div class="stat"><strong>Level 25</strong><span>Reached and confirmed by Google in January 2023</span></div>
           </div>
-          <h3 style="color:var(--teal);text-align:center;">Contribution breakdown shown 
+          <h3 style="color:var(--teal);text-align:center;">Contribution breakdown shown on the dashboard</h3>
+          <ul class="task-list">
+            <li><span>Image Label Verification</span><b>12,365</b></li>
+            <li><span>Glide Type</span><b>9,867</b></li>
+            <li><span>Translation Validation</span><b>914</b></li>
+            <li><span>Translation</span><b>255</b></li>
+            <li><span>Handwriting Recognition</span><b>229</b></li>
+            <li><span>Audio Validation</span><b>132</b></li>
+            <li><span>Sentiment Evaluation</span><b>37</b></li>
+            <li><span>Image Capture</span><b>10</b></li>
+            <li><span>Smart Camera</span><b>9</b></li>
+            <li><span>Food Compare</span><b>8</b></li>
+          </ul>
+          <div class="achievement-note">The Google Crowdsource team emailed me on 4 January 2023 to congratulate me on crossing Level 25 and invited me to be featured as a Top Contributor in its community spotlight series. My dashboard later displayed Level 23 after some completed task records were removed; the historical Level 25 achievement is documented by Google's email.</div>
+        </div>
+      </div>
+    </section>
+
+<section class="contact" id="contact">
+      <div class="container">
+        <div class="section-heading"><h2>Contact Me</h2><p>For professional opportunities, collaboration and project enquiries.</p></div>
+        <div class="contact-links">
+          <a href="mailto:mamekalif@gmail.com">✉ mamekalif@gmail.com</a>
+          <a href="https://wa.me/251913830630" target="_blank" rel="noopener">WhatsApp: +251 913 830 630</a>
+          <a href="https://www.linkedin.com/in/mohammed-kalif-umar/" target="_blank" rel="noopener">LinkedIn Profile</a>
+          <a href="https://github.com/mamekalif" target="_blank" rel="noopener">GitHub: mamekalif</a>
+          <a href="https://mamekalif.github.io/" target="_blank" rel="noopener">Portfolio Website</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">© <span id="year">2026</span> Mohammed Kalif Umar, DVM. All rights reserved. | Ethiopia</div></footer>
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Open navigation');
+      });
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
