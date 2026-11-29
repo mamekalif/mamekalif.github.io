@@ -83,10 +83,11 @@
     .task-list li{padding:10px 12px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;color:#435656;font-size:.9rem}
     .task-list b{color:var(--teal);white-space:nowrap}
     .achievement-note{margin-top:18px;padding:14px 16px;background:#fff8e9;border-left:4px solid var(--gold);border-radius:8px;color:#6b531f;font-size:.88rem}
-    .language-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-    .language-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:19px;min-width:0;width:100%;text-align:center;box-shadow:var(--shadow);overflow-wrap:anywhere}
-    .language-card strong{display:block;color:var(--teal);font-size:1.04rem}
-    .language-card span{color:var(--muted);font-size:.88rem}
+    .language-grid{display:flex;flex-wrap:wrap;gap:15px;width:100%;align-items:stretch}
+    .language-card{flex:1 1 210px;min-width:0;width:auto;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 16px;text-align:center;box-shadow:var(--shadow);overflow:visible}
+    .language-card strong{display:block;color:var(--teal);font-size:1.04rem;line-height:1.45;white-space:normal;overflow-wrap:break-word}
+    .language-card span{display:block;color:var(--muted);font-size:.92rem;line-height:1.5;margin-top:5px;white-space:normal}
+    
     .contact{color:#fff;background:var(--teal)}
     .contact .section-heading h2{color:#fff}
     .contact .section-heading p{color:#c9d9d8}
@@ -118,20 +119,12 @@
       .hero-grid{grid-template-columns:1fr;gap:25px;padding:40px 0}
       .hero-visual img{max-height:320px}.hero-note{text-align:left}
       section{padding:54px 0}
-      .cards,.portfolio-grid,.language-grid{grid-template-columns:minmax(0,1fr)}
+      .cards,.portfolio-grid{grid-template-columns:minmax(0,1fr)}
+      .language-card{flex:1 1 100%;}
       .stats{grid-template-columns:1fr}
       .task-list{grid-template-columns:1fr}
       .card{padding:20px}.contact-links{flex-direction:column}
       .contact-links a{text-align:center}
-    }
-    /* Defensive responsive rules for mobile browsers using a wide layout viewport. */
-    @media (max-width: 1100px) {
-      .language-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); width:100%; }
-      .language-card { min-width:0; width:100%; }
-    }
-    @media (max-width: 600px) {
-      .language-grid { grid-template-columns:minmax(0,1fr); }
-      .language-card strong, .language-card span { white-space:normal; }
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important}}
   </style>
@@ -229,6 +222,18 @@
       </div>
     </section>
 
+    <section class="languages" id="languages">
+      <div class="container">
+        <div class="section-heading"><h2>Languages</h2><p>Language proficiency for professional communication and language-data work.</p></div>
+        <div class="language-grid" role="list" aria-label="Languages and proficiency levels">
+          <div class="language-card" role="listitem"><strong>Afaan Oromoo</strong><span>Native</span></div>
+          <div class="language-card" role="listitem"><strong>Amharic</strong><span>Native</span></div>
+          <div class="language-card" role="listitem"><strong>Somali</strong><span>Native</span></div>
+          <div class="language-card" role="listitem"><strong>English</strong><span>Fluent</span></div>
+        </div>
+      </div>
+    </section>
+
     <section class="achievement" id="crowdsource">
       <div class="container">
         <div class="section-heading"><h2>Google Crowdsource — AI Data Contributions</h2><p>Documented community contributions supporting language and data resources.</p></div>
@@ -239,13 +244,4 @@
             <div class="stat"><strong>11</strong><span>Different task types</span></div>
             <div class="stat"><strong>Level 25</strong><span>Reached and confirmed by Google in January 2023</span></div>
           </div>
-          <h3 style="color:var(--teal);text-align:center;">Contribution breakdown shown on the dashboard</h3>
-          <ul class="task-list">
-            <li><span>Image Label Verification</span><b>12,365</b></li>
-            <li><span>Glide Type</span><b>9,867</b></li>
-            <li><span>Translation Validation</span><b>914</b></li>
-            <li><span>Translation</span><b>255</b></li>
-            <li><span>Handwriting Recognition</span><b>229</b></li>
-            <li><span>Audio Validation</span><b>132</b></li>
-            <li><span>Sentiment Evaluation</span><b>37</b></li>
-    
+          <h3 style="color:var(--teal);text-align:center;">Contribution breakdown shown 
