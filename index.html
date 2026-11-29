@@ -3,146 +3,117 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Professional portfolio of Mohammed Kalif Umar, Doctor of Veterinary Medicine, humanitarian and field operations professional, and Afaan Oromoo language technology contributor.">
+  <meta name="description" content="Professional portfolio of Mohammed Kalif Umar, DVM — humanitarian field operations, MEAL, research and Afaan Oromoo AI language data contributor.">
   <meta name="theme-color" content="#062f31">
-  <title>Mohammed Kalif Umar | Professional Portfolio</title>
+  <title>Mohammed Kalif Umar, DVM | Professional Portfolio</title>
   <style>
     :root {
-      --teal: #062f31;
-      --teal-2: #0b4142;
-      --gold: #d99116;
-      --gold-light: #f0b64c;
-      --ink: #173638;
-      --muted: #5e6d6d;
-      --paper: #ffffff;
-      --soft: #f4f7f6;
-      --line: #dfe7e5;
-      --shadow: 0 12px 32px rgba(5, 38, 39, .08);
-      --radius: 18px;
+      --teal:#062f31; --teal2:#0b4142; --gold:#d99116; --gold-light:#f0b64c;
+      --ink:#173638; --muted:#5e6d6d; --paper:#fff; --soft:#f4f7f6;
+      --line:#dfe7e5; --shadow:0 12px 32px rgba(5,38,39,.08); --radius:18px;
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      color: var(--ink);
-      background: var(--paper);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.65;
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;color:var(--ink);background:var(--paper);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
+    a{color:inherit}
+    .container{width:min(1160px,calc(100% - 40px));margin:0 auto}
+    .site-header{position:sticky;top:0;z-index:20;background:rgba(4,39,41,.97);border-bottom:1px solid rgba(255,255,255,.16);backdrop-filter:blur(12px)}
+    .nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:13px;color:#fff;text-decoration:none;min-width:220px}
+    .brand-mark{width:50px;height:50px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:#fff;font-family:Georgia,serif;font-size:22px}
+    .brand-name{display:block;font-weight:800;letter-spacing:.035em;font-size:.92rem;line-height:1.25}
+    .brand-sub{color:var(--gold-light);font-size:.8rem}
+    .nav-links{display:flex;align-items:center;gap:19px}
+    .nav-links a{color:#f4f8f7;text-decoration:none;font-weight:650;font-size:.88rem}
+    .nav-links a:hover{color:var(--gold-light)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:9px;padding:11px 16px;text-decoration:none;font-weight:750;transition:transform .2s ease,background .2s ease}
+    .nav-cta,.btn-primary{color:#172d2d;background:var(--gold);border:1px solid var(--gold)}
+    .nav-cta:hover,.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px)}
+    .btn-outline{color:#fff;border:1px solid var(--gold);background:transparent}
+    .btn-outline:hover{background:rgba(217,145,22,.14);transform:translateY(-2px)}
+    .menu-toggle{display:none;color:#fff;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:8px;padding:8px 11px;font-size:1.2rem}
+    .hero{color:#fff;background:linear-gradient(120deg,#052c2e,#0a4142);overflow:hidden}
+    .hero-grid{min-height:450px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:34px;padding:48px 0}
+    .eyebrow{color:var(--gold-light);text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:800}
+    h1{margin:12px 0 10px;color:#fff;font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.08;letter-spacing:-.035em}
+    .hero-role{margin:0 0 18px;color:var(--gold-light);font-size:1.06rem;font-weight:750}
+    .hero-copy{max-width:650px;color:#e5eeee;font-size:1rem}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
+    .hero-visual img{display:block;width:100%;aspect-ratio:1/1;max-height:400px;object-fit:cover;border-radius:22px;border:1px solid rgba(240,182,76,.65);box-shadow:0 24px 60px rgba(0,0,0,.28)}
+    .hero-note{margin-top:9px;color:#c9d9d8;font-size:.76rem;text-align:right}
+    section{padding:70px 0;scroll-margin-top:88px}
+    .section-heading{text-align:center;margin:0 auto 34px;max-width:760px}
+    .section-heading h2{margin:0 0 8px;color:var(--teal);font-size:clamp(1.7rem,3vw,2.25rem);line-height:1.2}
+    .section-heading p{margin:0;color:var(--muted)}
+    .about{background:#fff}
+    .about-panel{max-width:900px;margin:0 auto;font-size:1.02rem;color:#435656}
+    .about-panel p{margin:0 0 14px}
+    .expertise,.languages{background:var(--soft)}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .card{padding:23px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .card-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:50%;color:#fff;background:var(--teal);font-size:1.3rem;margin-bottom:14px}
+    .card:nth-child(even) .card-icon{background:var(--gold)}
+    .card h3{margin:0 0 8px;color:var(--teal);font-size:1.05rem;line-height:1.35}
+    .card p{margin:0;color:var(--muted);font-size:.91rem}
+    .work-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+    .subheading{color:var(--teal);font-size:1.5rem;margin:0 0 24px}
+    .timeline{border-left:2px solid var(--gold);margin-left:9px;padding-left:24px}
+    .timeline-item{position:relative;margin-bottom:25px}
+    .timeline-item:before{content:"";position:absolute;left:-33px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--gold);border:3px solid #fff;box-shadow:0 0 0 1px var(--gold)}
+    .timeline-item h3{margin:0 0 4px;font-size:1rem;color:var(--teal)}
+    .timeline-meta{color:#8a5b0a;font-size:.86rem;font-weight:700}
+    .timeline-item p{margin:7px 0 0;color:var(--muted);font-size:.91rem}
+    .portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .portfolio-card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;box-shadow:var(--shadow)}
+    .portfolio-card h3{margin:0;padding:15px 17px;color:#fff;background:var(--teal);font-size:.98rem}
+    .portfolio-card:nth-child(2) h3{background:#b9780b}
+    .portfolio-card ul{margin:0;padding:17px 18px 18px 35px}
+    .portfolio-card li{margin:0 0 11px;color:#465757;font-size:.89rem}
+    .portfolio-card a{color:#176365;font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px}
+    .portfolio-card a:hover{color:#9b650d}
+    .notice{padding:12px 15px;background:#fff8e9;border-left:4px solid var(--gold);border-radius:8px;color:#6b531f;font-size:.84rem;margin:0 15px 16px}
+    .achievement{background:#fff}
+    .achievement-panel{max-width:1000px;margin:0 auto}
+    .achievement-intro{text-align:center;color:var(--muted);max-width:800px;margin:0 auto 25px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:25px 0}
+    .stat{padding:20px;text-align:center;background:var(--soft);border:1px solid var(--line);border-radius:14px}
+    .stat strong{display:block;color:var(--teal);font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2}
+    .stat span{color:var(--muted);font-size:.88rem}
+    .task-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 22px;margin:20px 0 0;padding:0;list-style:none}
+    .task-list li{padding:10px 12px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;color:#435656;font-size:.9rem}
+    .task-list b{color:var(--teal);white-space:nowrap}
+    .achievement-note{margin-top:18px;padding:14px 16px;background:#fff8e9;border-left:4px solid var(--gold);border-radius:8px;color:#6b531f;font-size:.88rem}
+    .language-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+    .language-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:19px;text-align:center;box-shadow:var(--shadow)}
+    .language-card strong{display:block;color:var(--teal);font-size:1.04rem}
+    .language-card span{color:var(--muted);font-size:.88rem}
+    .contact{color:#fff;background:var(--teal)}
+    .contact .section-heading h2{color:#fff}
+    .contact .section-heading p{color:#c9d9d8}
+    .contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:13px}
+    .contact-links a{color:#fff;text-decoration:none;padding:11px 15px;border:1px solid rgba(255,255,255,.25);border-radius:9px}
+    .contact-links a:hover{border-color:var(--gold);color:var(--gold-light)}
+    footer{padding:18px 0;color:#c8d7d6;background:#042426;text-align:center;font-size:.82rem}
+    @media(max-width:950px){.nav-links{gap:11px}.nav-links a{font-size:.82rem}.cards{grid-template-columns:repeat(2,1fr)}.work-grid{grid-template-columns:1fr}}
+    @media(max-width:700px){
+      .container{width:min(100% - 30px,560px)}
+      .nav{min-height:68px;flex-wrap:wrap;padding:8px 0}
+      .brand{min-width:0}.brand-mark{width:43px;height:43px;font-size:19px}
+      .brand-name{font-size:.76rem}.brand-sub{font-size:.7rem}
+      .menu-toggle{display:block}
+      .nav-links{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:5px 0 12px}
+      .nav-links.open{display:flex}.nav-links a{padding:10px 4px;font-size:.9rem}
+      .nav-cta{display:none}
+      .hero-grid{grid-template-columns:1fr;gap:25px;padding:40px 0}
+      .hero-visual img{max-height:320px}.hero-note{text-align:left}
+      section{padding:54px 0}
+      .cards,.portfolio-grid,.language-grid{grid-template-columns:1fr}
+      .stats{grid-template-columns:1fr}
+      .task-list{grid-template-columns:1fr}
+      .card{padding:20px}.contact-links{flex-direction:column}
+      .contact-links a{text-align:center}
     }
-    a { color: inherit; }
-    .container { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
-    .site-header {
-      position: sticky; top: 0; z-index: 20;
-      background: rgba(4, 39, 41, .97);
-      border-bottom: 1px solid rgba(255,255,255,.16);
-      backdrop-filter: blur(12px);
-    }
-    .nav { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand { display: flex; align-items: center; gap: 13px; color: white; text-decoration: none; min-width: 220px; }
-    .brand-mark {
-      width: 54px; height: 54px; border: 2px solid var(--gold); border-radius: 50%;
-      display: grid; place-items: center; color: white; font-family: Georgia, serif; font-size: 24px;
-    }
-    .brand-name { display: block; font-weight: 800; letter-spacing: .035em; font-size: .96rem; line-height: 1.25; }
-    .brand-sub { color: var(--gold-light); font-size: .82rem; }
-    .nav-links { display: flex; align-items: center; gap: 24px; }
-    .nav-links a { color: #f4f8f7; text-decoration: none; font-weight: 650; font-size: .9rem; }
-    .nav-links a:hover { color: var(--gold-light); }
-    .nav-cta, .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
-      border-radius: 9px; padding: 11px 17px; text-decoration: none; font-weight: 750;
-      transition: transform .2s ease, background .2s ease;
-    }
-    .nav-cta, .btn-primary { color: #172d2d; background: var(--gold); border: 1px solid var(--gold); }
-    .nav-cta:hover, .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
-    .btn-outline { color: white; border: 1px solid var(--gold); background: transparent; }
-    .btn-outline:hover { background: rgba(217,145,22,.14); transform: translateY(-2px); }
-    .menu-toggle { display: none; color: white; border: 1px solid rgba(255,255,255,.3); background: transparent; border-radius: 8px; padding: 8px 11px; font-size: 1.2rem; }
-
-    .hero { color: white; background: linear-gradient(120deg, #052c2e, #0a4142); overflow: hidden; }
-    .hero-grid { min-height: 470px; display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 34px; padding-top: 48px; padding-bottom: 48px; }
-    .eyebrow { color: var(--gold-light); text-transform: uppercase; letter-spacing: .14em; font-size: .82rem; font-weight: 800; }
-    h1 { margin: 12px 0 10px; color: white; font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.08; letter-spacing: -.035em; }
-    .hero-role { margin: 0 0 18px; color: var(--gold-light); font-size: 1.08rem; font-weight: 750; }
-    .hero-copy { max-width: 650px; color: #e5eeee; font-size: 1.02rem; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
-    .hero-visual { position: relative; }
-    .hero-visual img { display: block; width: 100%; aspect-ratio: 1 / 1; max-height: 410px; object-fit: cover; border-radius: 22px; border: 1px solid rgba(240,182,76,.65); box-shadow: 0 24px 60px rgba(0,0,0,.28); }
-    .hero-note { margin-top: 10px; color: #c9d9d8; font-size: .78rem; text-align: right; }
-
-    section { padding: 76px 0; scroll-margin-top: 88px; }
-    .section-heading { text-align: center; margin: 0 auto 36px; max-width: 720px; }
-    .section-heading h2 { margin: 0 0 8px; color: var(--teal); font-size: clamp(1.7rem, 3vw, 2.25rem); line-height: 1.2; }
-    .section-heading p { margin: 0; color: var(--muted); }
-    .about { background: white; }
-    .about-panel { max-width: 900px; margin: 0 auto; font-size: 1.03rem; color: #435656; }
-    .about-panel p { margin: 0 0 14px; }
-    .expertise { background: var(--soft); }
-    .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
-    .card { padding: 24px; background: white; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
-    .card-icon { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; color: white; background: var(--teal); font-size: 1.35rem; margin-bottom: 15px; }
-    .card:nth-child(even) .card-icon { background: var(--gold); }
-    .card h3 { margin: 0 0 9px; color: var(--teal); font-size: 1.08rem; line-height: 1.35; }
-    .card p { margin: 0; color: var(--muted); font-size: .92rem; }
-
-    .work-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 42px; align-items: start; }
-    .subheading { color: var(--teal); font-size: 1.55rem; margin: 0 0 25px; }
-    .timeline { border-left: 2px solid var(--gold); margin-left: 9px; padding-left: 25px; }
-    .timeline-item { position: relative; margin-bottom: 27px; }
-    .timeline-item::before { content: ""; position: absolute; left: -34px; top: 7px; width: 14px; height: 14px; border-radius: 50%; background: var(--gold); border: 3px solid white; box-shadow: 0 0 0 1px var(--gold); }
-    .timeline-item h3 { margin: 0 0 4px; font-size: 1.02rem; color: var(--teal); }
-    .timeline-meta { color: #8a5b0a; font-size: .88rem; font-weight: 700; }
-    .timeline-item p { margin: 7px 0 0; color: var(--muted); font-size: .92rem; }
-
-    .portfolio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .portfolio-card { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: white; box-shadow: var(--shadow); }
-    .portfolio-card h3 { margin: 0; padding: 15px 17px; color: white; background: var(--teal); font-size: 1rem; }
-    .portfolio-card:nth-child(2) h3 { background: #b9780b; }
-    .portfolio-card ul { margin: 0; padding: 17px 18px 20px 35px; }
-    .portfolio-card li { margin: 0 0 12px; color: #465757; font-size: .9rem; }
-    .portfolio-card a { color: #176365; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-    .portfolio-card a:hover { color: #9b650d; }
-    .notice { padding: 12px 16px; background: #fff8e9; border-left: 4px solid var(--gold); border-radius: 8px; color: #6b531f; font-size: .85rem; margin-top: 14px; }
-
-    .contact { color: white; background: var(--teal); }
-    .contact .section-heading h2 { color: white; }
-    .contact .section-heading p { color: #c9d9d8; }
-    .contact-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
-    .contact-links a { color: white; text-decoration: none; padding: 11px 15px; border: 1px solid rgba(255,255,255,.25); border-radius: 9px; }
-    .contact-links a:hover { border-color: var(--gold); color: var(--gold-light); }
-    footer { padding: 18px 0; color: #c8d7d6; background: #042426; text-align: center; font-size: .82rem; }
-
-    @media (max-width: 900px) {
-      .nav-links { gap: 13px; }
-      .cards { grid-template-columns: repeat(2, 1fr); }
-      .work-grid { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 680px) {
-      .container { width: min(100% - 30px, 560px); }
-      .nav { min-height: 70px; flex-wrap: wrap; padding: 9px 0; }
-      .brand { min-width: 0; }
-      .brand-mark { width: 45px; height: 45px; font-size: 20px; }
-      .brand-name { font-size: .78rem; }
-      .brand-sub { font-size: .72rem; }
-      .menu-toggle { display: block; }
-      .nav-links { display: none; width: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 5px 0 12px; }
-      .nav-links.open { display: flex; }
-      .nav-links a { padding: 10px 4px; }
-      .nav-cta { display: none; }
-      .hero-grid { grid-template-columns: 1fr; gap: 28px; padding-top: 42px; padding-bottom: 42px; }
-      .hero-visual img { max-height: 330px; }
-      .hero-note { text-align: left; }
-      section { padding: 58px 0; }
-      .cards { grid-template-columns: 1fr; }
-      .portfolio-grid { grid-template-columns: 1fr; }
-      .card { padding: 21px; }
-      .contact-links { flex-direction: column; }
-      .contact-links a { text-align: center; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { transition-duration: .01ms !important; }
-    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
@@ -154,7 +125,7 @@
       </a>
       <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a>
+        <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#crowdsource">Google Crowdsource</a><a href="#portfolio">Portfolio</a><a href="#languages">Languages</a><a href="#contact">Contact</a>
       </nav>
       <a class="nav-cta" href="#portfolio">↓ Download CVs</a>
     </div>
@@ -174,7 +145,7 @@
           </div>
         </div>
         <div class="hero-visual">
-          <img src="portfolio-hero-banner.jpg" alt="Portfolio illustration combining Ethiopian pastoral livestock, a data dashboard and Afaan Oromoo language technology">
+          <img src="portfolio-hero-banner.jpg" alt="Portfolio illustration representing livestock, data management and Afaan Oromoo language technology">
           <div class="hero-note">Illustrative visual representing professional areas of work.</div>
         </div>
       </div>
@@ -197,7 +168,7 @@
           <article class="card"><div class="card-icon">♧</div><h3>Humanitarian &amp; MEAL</h3><p>Field operations, programme coordination, community engagement, monitoring support, data quality, operational reporting and accountability.</p></article>
           <article class="card"><div class="card-icon">🐄</div><h3>Livestock &amp; Veterinary Services</h3><p>Animal health programmes, vaccination operations, disease surveillance, veterinary input supply chains and pastoralist livestock development.</p></article>
           <article class="card"><div class="card-icon">▥</div><h3>Research &amp; Field Data</h3><p>Digital data collection, KoboToolbox, field assessments, information management, data validation and research support.</p></article>
-          <article class="card"><div class="card-icon">◎</div><h3>Afaan Oromoo AI &amp; Language Technology</h3><p>Audio contribution and validation, linguistic annotation, language data activities and support for Afaan Oromoo digital resources.</p></article>
+          <article class="card"><div class="card-icon">◎</div><h3>Afaan Oromoo AI &amp; Language Technology</h3><p>Language-data contribution, translation validation, image-label verification, audio validation and other data-quality tasks.</p></article>
         </div>
       </div>
     </section>
@@ -216,12 +187,12 @@
         </div>
         <div id="portfolio">
           <h2 class="subheading">CVs &amp; Project Portfolio</h2>
-          <p style="color:var(--muted);margin-top:-15px;">Download my professional CVs and explore selected project materials.</p>
+          <p style="color:var(--muted);margin-top:-15px;">Download my targeted professional CVs and explore selected project materials.</p>
           <div class="portfolio-grid">
             <article class="portfolio-card"><h3>▤ Professional CVs</h3><ul>
               <li><a href="CVs/Mohammed_Kalif_Umar_Humanitarian_MEAL_CV.pdf" target="_blank" rel="noopener">Humanitarian &amp; MEAL CV (PDF)</a></li>
               <li><a href="CVs/Mohammed_Kalif_Umar_Research_Field_Data_CV.pdf" target="_blank" rel="noopener">Research &amp; Field Data CV (PDF)</a></li>
-              <li><a href="CVs/Mohammed_Kalif_Umar_AI_Linguistic_Data_CV.pdf" target="_blank" rel="noopener">Afaan Oromoo AI &amp; Linguistic Data CV (PDF)</a></li>
+              <li><a href="CVs/Mohammed_Kalif_Umar_AI_Linguistic_Data_CV_Updated.pdf" target="_blank" rel="noopener">Afaan Oromoo AI &amp; Linguistic Data CV (PDF)</a></li>
             </ul></article>
             <article class="portfolio-card"><h3>▰ Humanitarian &amp; MEAL Projects</h3><ul>
               <li><a href="Humanitarian_MEAL/Babile_Household_Assessment_XLSForm_v2.xlsx" target="_blank" rel="noopener">KoboToolbox Household Assessment XLSForm</a></li>
@@ -238,36 +209,36 @@
       </div>
     </section>
 
-    <section class="contact" id="contact">
+    <section class="achievement" id="crowdsource">
       <div class="container">
-        <div class="section-heading"><h2>Contact Me</h2><p>For professional opportunities, collaboration and project enquiries.</p></div>
-        <div class="contact-links">
-          <a href="mailto:mamekalif@gmail.com">✉ mamekalif@gmail.com</a>
-          <a href="https://wa.me/251913830630" target="_blank" rel="noopener">WhatsApp: +251 913 830 630</a>
-          <a href="https://www.linkedin.com/in/mohammed-kalif-umar/" target="_blank" rel="noopener">LinkedIn Profile</a>
-          <a href="https://github.com/mamekalif" target="_blank" rel="noopener">GitHub: mamekalif</a>
-          <a href="https://mamekalif.github.io/" target="_blank" rel="noopener">Portfolio Website</a>
+        <div class="section-heading"><h2>Google Crowdsource — AI Data Contributions</h2><p>Documented community contributions supporting language and data resources.</p></div>
+        <div class="achievement-panel">
+          <p class="achievement-intro">As an Afaan Oromoo contributor to Google Crowdsource (2022–2023), I participated in a range of language, image, audio and data-evaluation tasks.</p>
+          <div class="stats">
+            <div class="stat"><strong>23,829</strong><span>Total contributions shown on dashboard</span></div>
+            <div class="stat"><strong>11</strong><span>Different task types</span></div>
+            <div class="stat"><strong>Level 25</strong><span>Reached and confirmed by Google in January 2023</span></div>
+          </div>
+          <h3 style="color:var(--teal);text-align:center;">Contribution breakdown shown on the dashboard</h3>
+          <ul class="task-list">
+            <li><span>Image Label Verification</span><b>12,365</b></li>
+            <li><span>Glide Type</span><b>9,867</b></li>
+            <li><span>Translation Validation</span><b>914</b></li>
+            <li><span>Translation</span><b>255</b></li>
+            <li><span>Handwriting Recognition</span><b>229</b></li>
+            <li><span>Audio Validation</span><b>132</b></li>
+            <li><span>Sentiment Evaluation</span><b>37</b></li>
+            <li><span>Image Capture</span><b>10</b></li>
+            <li><span>Smart Camera</span><b>9</b></li>
+            <li><span>Food Compare</span><b>8</b></li>
+          </ul>
+          <div class="achievement-note">The Google Crowdsource team emailed me on 4 January 2023 to congratulate me on crossing Level 25 and invited me to be featured as a Top Contributor in its community spotlight series. My dashboard later displayed Level 23 after some completed task records were removed; the historical Level 25 achievement is documented by Google's email.</div>
         </div>
       </div>
     </section>
-  </main>
 
-  <footer><div class="container">© <span id="year">2026</span> Mohammed Kalif Umar. All rights reserved. | Ethiopia</div></footer>
-  <script>
-    const menuToggle = document.getElementById('menuToggle');
-    const navLinks = document.getElementById('navLinks');
-    menuToggle.addEventListener('click', () => {
-      const isOpen = navLinks.classList.toggle('open');
-      menuToggle.setAttribute('aria-expanded', String(isOpen));
-      menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
-    });
-    navLinks.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        navLinks.classList.remove('open');
-        menuToggle.setAttribute('aria-expanded', 'false');
-      });
-    });
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
-</body>
-</html>
+    <section class="languages" id="languages">
+      <div class="container">
+        <div class="section-heading"><h2>Languages</h2><p>Language proficiency for professional communication and language-data work.</p></div>
+        <div class="language-grid">
+          <div class="language-card"><strong>Afaan Oromoo</strong><span>Na
