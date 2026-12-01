@@ -1,65 +1,42 @@
-
 # Afaan Oromoo AI and Linguistic Data Portfolio
 
-## Professional Profile
+## Professional profile
 
-Afaan Oromoo language-data contributor with documented experience supporting Google Crowdsource language and data initiatives from 2022 to 2023.
+Afaan Oromoo language-data contributor with documented Google Crowdsource experience (2022–2023), alongside a self-directed Afaan Oromoo proverb annotation pilot completed in 2026.
 
-Contributed **23,829 total data points** across multiple Crowdsource activities involving language, audio, image and data validation.
+## Google Crowdsource experience
 
-## Google Crowdsource Experience
+- 23,829 contributions across 11 task types, as recorded on the contribution dashboard.
+- Activities included image-label verification, Glide Type, translation and translation validation, handwriting recognition, audio validation, and sentiment evaluation.
+- Google confirmed Level 25 in an email dated 4 January 2023. A later dashboard displayed Level 23 after some task records were removed.
+- The Google Crowdsource team also invited me to be featured in its Top Contributor community spotlight series.
 
-**Afaan Oromoo Audio and Text Translation Contributor**  
-Google Crowdsource | Remote | 2022–2023
+## Featured portfolio project: Afaan Oromoo proverb annotation
 
-- Contributed 23,829 total contributions, as displayed on my Crowdsource dashboard.
-- Participated in 11 different task types.
-- Contributed to Afaan Oromoo audio donation and audio validation activities.
-- Performed translation and translation validation tasks.
-- Participated in image-label verification, handwriting recognition and sentiment evaluation.
-- Also contributed to Glide Type, image capture, Smart Camera and Food Compare tasks.
-- Applied native Afaan Oromoo language knowledge and Qubee orthography.
-- Reached Level 25, confirmed by Google in January 2023.
-- Recognized as a Top Contributor for Oromo on the Vocalize 2.0 campaign final scoreboard in March 2023.
+I completed a **100-record self-directed annotation pilot** using a user-provided proverb CSV. The working dataset contains 27 columns: 15 original source fields preserved, plus 12 annotation and review fields.
 
-**Achievement note:** My dashboard later displayed Level 23 after some completed task records were removed. My historical Level 25 achievement is supported by Google's January 2023 email recognition.
+The project demonstrates topic and theme classification, communicative-function and sentiment labeling, confidence assessment, taxonomy decisions, bilingual Afaan Oromoo/English rationales, and structural quality checks.
 
-## Portfolio Documents
+- [Read the 100-record pilot overview](Mammaaksa_100_Record_Pilot.md)
+- [Read the master dataset QA report](Mammaaksa_Records_1-100_QA_Report.txt)
+- [View the Afaan Oromoo annotation portfolio PDF](Mohammed_Kalif_Umar_Afaan_Oromoo_AI_Annotation_Portfolio_Revised.pdf)
 
-### Main Portfolio
+**Responsible-use note:** Independent second-annotator review is pending, and source provenance/redistribution permission has not been assessed. The annotated master CSV is therefore not published in this repository. This is a self-directed portfolio project, not paid client work or a gold-standard corpus.
 
-[Download Afaan Oromoo AI Annotation Portfolio — Clean PDF](Mohammed_Kalif_Umar_Afaan_Oromoo_AI_Annotation_Portfolio_Clean.pdf)
+## Demonstration samples
 
-### Demonstration Samples
+The 25-example workbook is a synthetic demonstration. It is not real Google data, client work, or production records.
 
-The synthetic annotation examples demonstrate my understanding of:
+- [25 synthetic annotation examples (Excel)](Afaan_Oromoo_AI_Annotation_Portfolio_25_Synthetic_Examples.xlsx)
 
-- Text classification
-- Linguistic annotation
-- Translation review
-- Audio transcription quality review
-- Language quality assessment
-- AI response evaluation
+## Key skills and interests
 
-**Important:** Demonstration examples are synthetic. They are not real Google datasets, client assignments or production records.
-
-## Key Areas of Experience
-
-- Afaan Oromoo language-data contribution
-- Audio validation and quality review
+- Afaan Oromoo language-data contribution and Qubee orthography
+- Text annotation, classification, and taxonomy development
 - Translation and translation validation
-- Image-label verification
-- Handwriting recognition
-- Sentiment evaluation
-- Linguistic accuracy and Qubee orthography
-- Digital data quality and annotation
+- Audio validation and language quality review
+- Image-label verification and handwriting recognition
+- Sentiment evaluation and bilingual rationale writing
+- Data quality checks and responsible dataset documentation
 
-## Professional Interests
-
-I am interested in remote opportunities involving:
-
-- Afaan Oromoo AI language evaluation
-- AI data annotation and quality assurance
-- Translation and transcription
-- Speech and language-data validation
-- African language technology
+Interested in remote Afaan Oromoo AI annotation, language evaluation, transcription, translation review, and linguistic quality-assurance opportunities.
