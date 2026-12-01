@@ -1,14 +1,15 @@
-Afaan Oromoo AI and Linguistic Data Portfolio
 
-Professional Profile
+# Afaan Oromoo AI and Linguistic Data Portfolio
 
-Afaan Oromoo language-data contributor with practical experience supporting Google's Crowdsource language and data initiatives from 2022 to 2023.
+## Professional Profile
 
-Contributed more than 23,800 data points across multiple Crowdsource activities involving language, audio, image and data validation.
+Afaan Oromoo language-data contributor with documented experience supporting Google Crowdsource language and data initiatives from 2022 to 2023.
 
-Google Crowdsource Experience
+Contributed **23,829 total data points** across multiple Crowdsource activities involving language, audio, image and data validation.
 
-Afaan Oromoo Audio and Text Translation Contributor
+## Google Crowdsource Experience
+
+**Afaan Oromoo Audio and Text Translation Contributor**  
 Google Crowdsource | Remote | 2022–2023
 
 - Contributed 23,829 total contributions, as displayed on my Crowdsource dashboard.
@@ -17,13 +18,32 @@ Google Crowdsource | Remote | 2022–2023
 - Performed translation and translation validation tasks.
 - Participated in image-label verification, handwriting recognition and sentiment evaluation.
 - Also contributed to Glide Type, image capture, Smart Camera and Food Compare tasks.
-- Applied native Afaan Oromoo language knowledge and Qubee orthography in language-related activities.
-- Reached Level 25 and received recognition from the Google Crowdsource team.
-- Recognized as a Top Contributor for Oromo on the Vocalize 2.0 campaign scoreboard in March 2023.
+- Applied native Afaan Oromoo language knowledge and Qubee orthography.
+- Reached Level 25, confirmed by Google in January 2023.
+- Recognized as a Top Contributor for Oromo on the Vocalize 2.0 campaign final scoreboard in March 2023.
 
-Achievement note: My dashboard later displayed Level 23 after some completed task records were removed. The historical Level 25 achievement is supported by the recognition I received from Google.
+**Achievement note:** My dashboard later displayed Level 23 after some completed task records were removed. My historical Level 25 achievement is supported by Google's January 2023 email recognition.
 
-Key Areas of Experience
+## Portfolio Documents
+
+### Main Portfolio
+
+[Download Afaan Oromoo AI Annotation Portfolio — Clean PDF](Mohammed_Kalif_Umar_Afaan_Oromoo_AI_Annotation_Portfolio_Clean.pdf)
+
+### Demonstration Samples
+
+The synthetic annotation examples demonstrate my understanding of:
+
+- Text classification
+- Linguistic annotation
+- Translation review
+- Audio transcription quality review
+- Language quality assessment
+- AI response evaluation
+
+**Important:** Demonstration examples are synthetic. They are not real Google datasets, client assignments or production records.
+
+## Key Areas of Experience
 
 - Afaan Oromoo language-data contribution
 - Audio validation and quality review
@@ -34,25 +54,12 @@ Key Areas of Experience
 - Linguistic accuracy and Qubee orthography
 - Digital data quality and annotation
 
-Portfolio Demonstrations
-
-This folder contains:
-
-1. Afaan Oromoo AI Annotation Portfolio (PDF): A professional overview of my language-data experience and capabilities.
-2. 25 Synthetic Annotation Examples (PDF): Demonstration examples illustrating annotation approaches and quality-review skills.
-
-Important: Demonstration examples are synthetic and are not real Google datasets, client assignments or production records.
-
-Professional Interests
+## Professional Interests
 
 I am interested in remote opportunities involving:
 
 - Afaan Oromoo AI language evaluation
 - AI data annotation and quality assurance
-- Audio transcription and validation
-- Translation and linguistic review
-- African language technology and speech-data development
-
-Portfolio owner: Mohammed Kalif Umar
-Location: Ethiopia
-Main language specialisation: Afaan Oromoo
+- Translation and transcription
+- Speech and language-data validation
+- African language technology
