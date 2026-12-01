@@ -1,0 +1,16 @@
+Afaan Oromoo Proverb Annotation Project
+MASTER DATASET QUALITY CHECK REPORT
+
+Batch files merged: 10
+Records: 100
+Columns: 27
+IDs: 001-100; 100 unique; no duplicates or missing IDs
+Original 15 columns and source values: preserved exactly
+Blank annotation cells by column: {'New_Topic': 0, 'New_Theme': 0, 'New_Function': 0, 'New_Sentiment': 0, 'Confidence': 0, 'Rationale_AO': 0, 'Rationale_EN': 0, 'Source': 0, 'Permission_Status': 0, 'Guideline_Version': 0, 'Review_Status': 0, 'Reviewer_Comments': 100}
+Metadata values: {'Guideline_Version': ['1.1', '1.2'], 'Permission_Status': ['Not assessed'], 'Review_Status': ['Pending independent review']}
+
+Review limitations:
+- Annotations were reviewed and approved by the project owner in this workflow.
+- Independent review by a second fluent Afaan Oromoo annotator remains pending.
+- Permission/provenance status remains 'Not assessed'; check before public redistribution.
+- Blank Reviewer_Comments cells are intentional where no comment was supplied.
